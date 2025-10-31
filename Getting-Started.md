@@ -14,3 +14,43 @@ composeBom = "2025.10.01"
 ```
 This brings us to having compiled errors since `Icon` is not recognised. Here is why: 
 > The `androidx.compose.material.icons` library is no longer recommended for displaying Material Icons in Compose, as Material Symbols are the new way forward. We have stopped publishing updates to this library and it has been removed from the latest Material 3 library release, you can still manually reference it if you cannot migrate yet. [Source](https://developer.android.com/jetpack/androidx/releases/compose-material3#compose_material3_version_14_2)
+
+4. Visit [Google Icons](https://fonts.google.com/icons?query=home&selected=Material+Symbols+Outlined:favorite:FILL@0;wght@400;GRAD@0;opsz@24&icon.size=24&icon.color=%231f1f1f&icon.query=favorite&icon.platform=android) site and download icons that you need to replace. Here is the changes you need to make in `MainActivity`:
+
+```kt
+icon = {
+    Image(
+        painterResource(it.iconRes),
+        it.label,
+        colorFilter = ColorFilter.tint(MaterialTheme.colorScheme.primary)
+    )
+},
+```
+```kt
+enum class AppDestinations(
+    val label: String,
+    @field:DrawableRes val iconRes: Int,
+) {
+    HOME("Home", iconRes = R.drawable.home_24px),
+    FAVORITES("Favorites", iconRes = R.drawable.favorite_24px),
+    PROFILE("Profile", iconRes = R.drawable.account_circle_24px),
+}
+```
+and remove `tint` color tag from downloaded xml vector drawables.
+
+5. Run the app - it should work.
+6. Setup git:
+
+```bash
+cd ~/AndroidStudioProjects/Modern App
+git init
+git config user.name "IUAD1LOA"
+git config user.email "your_email@example.com"
+git config --list --show-origin | grep user.
+git add .
+git commit -m "Initial commit"
+git branch -M main
+git remote add origin git@github.com:IUAD1LOA/ModernAndroidApp (or HTTPS URL)
+git push -u origin main
+```
+
