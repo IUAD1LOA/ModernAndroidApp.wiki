@@ -1,0 +1,1 @@
+1. Install Android Studio (currently I use Android Studio Narwhal 4 Feature Drop | 2025.1.4)
