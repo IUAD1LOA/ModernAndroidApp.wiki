@@ -53,4 +53,28 @@ git branch -M main
 git remote add origin git@github.com:IUAD1LOA/ModernAndroidApp (or HTTPS URL)
 git push -u origin main
 ```
+where `.gitignore`
+```
+# IntelliJ/Android Studio
+*.iml
+.idea/*
+!.idea/codeStyles
+!.idea/codeStyles/**
+!.idea/inspectionProfiles
+!.idea/inspectionProfiles/**
+!.idea/runConfigurations.xml
+!.idea/runConfigurations
+!.idea/runConfigurations/**
+!.idea/vcs.xml
+
+# Android/Gradle
+.gradle
+/local.properties
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+```
 
