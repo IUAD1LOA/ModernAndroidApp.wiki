@@ -1,6 +1,6 @@
 ### Generate a new SSH key with a custom name (use `-f` to set the filename)
 ```bash
-ssh-keygen -t ed25519 -C "yevhen.ovsii@raiffeisen.ua" -f ~/.ssh/id_ed25519_personal
+ssh-keygen -t ed25519 -C "your@domain.com" -f ~/.ssh/id_ed25519_personal
 ```
 This creates:
 
