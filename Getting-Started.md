@@ -1,7 +1,7 @@
 1. Install Android Studio (currently I use Android Studio Narwhal 4 Feature Drop | 2025.1.4)
 2. File > New Project > Navigation UI Activity
 3. Update all dependencies in `libs.versions.toml`. Now I have this:
-```
+```toml
 agp = "8.13.0"
 kotlin = "2.2.21"
 coreKtx = "1.17.0"
@@ -49,12 +49,12 @@ git config user.email "your_email@example.com"
 git config --list --show-origin | grep user.
 git add .
 git commit -m "Initial commit"
-git branch -M main
+git branch -M main            # optional: rename to main
 git remote add origin git@github.com:IUAD1LOA/ModernAndroidApp (or HTTPS URL)
 git push -u origin main
 ```
 where `.gitignore`
-```
+```.gitignore
 # IntelliJ/Android Studio
 *.iml
 .idea/*
