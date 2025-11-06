@@ -50,7 +50,7 @@ git config --list --show-origin | grep user.
 git add .
 git commit -m "Initial commit"
 git branch -M main            # optional: rename to main
-git remote add origin git@github.com:IUAD1LOA/ModernAndroidApp (or HTTPS URL)
+git remote add origin git@github-personal.com:IUAD1LOA/ModernAndroidApp
 git push -u origin main
 ```
 where `.gitignore`
